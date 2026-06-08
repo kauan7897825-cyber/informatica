@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerTech Informática</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body{
+      background: linear-gradient(135deg, #001f4d, #005eff);
+      color:white;
+    }
+
+    header{
+      background: rgba(0,0,0,0.4);
+      padding:20px;
+      position: sticky;
+      top:0;
+      z-index:1000;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    header h1{
+      text-align:center;
+      color:#00e1ff;
+      margin-bottom:15px;
+      font-size:40px;
+    }
+
+    nav{
+      text-align:center;
+    }
+
+    nav button{
+      background:#00e1ff;
+      border:none;
+      padding:12px 20px;
+      margin:5px;
+      border-radius:10px;
+      font-size:16px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    nav button:hover{
+      background:white;
+      transform:scale(1.05);
+    }
+
+    section{
+      min-height:100vh;
+      padding:80px 20px;
+      display:none;
+    }
+
+    .active{
+      display:block;
+    }
+
+    .hero{
+      text-align:center;
+      margin-top:50px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:22px;
+      max-width:800px;
+      margin:auto;
+      line-height:1.6;
+    }
+
+    .cards{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:25px;
+      margin-top:50px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.1);
+      padding:25px;
+      width:300px;
+      border-radius:15px;
+      box-shadow:0 0 15px rgba(0,0,0,0.4);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:rgba(255,255,255,0.15);
+    }
+
+    .card h3{
+      color:#00e1ff;
+      margin-bottom:15px;
+    }
+
+    ul{
+      margin-top:20px;
+      padding-left:20px;
+      font-size:20px;
+      line-height:2;
+    }
+
+    .contato{
+      text-align:center;
+      font-size:22px;
+      line-height:2;
+    }
+
+    footer{
+      background:rgba(0,0,0,0.5);
+      text-align:center;
+      padding:20px;
+      font-size:18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>PowerTech Informática</h1>
+
+  <nav>
+    <button onclick="mostrarPagina('inicio')">Início</button>
+    <button onclick="mostrarPagina('computadores')">Computadores</button>
+    <button onclick="mostrarPagina('pecas')">Peças</button>
+    <button onclick="mostrarPagina('contato')">Contato</button>
+  </nav>
+</header>
+
+<!-- INÍCIO -->
+<section id="inicio" class="active">
+  <div class="hero">
+    <h2>Os Computadores Mais Potentes</h2>
+
+    <p>
+      Bem-vindo ao melhor site de informática!
+      Conheça computadores gamers, setups profissionais
+      e tecnologia de última geração.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>PC Gamer COM NVIDIA RTX</h3>
+        <p>
+          Máxima performance para jogos modernos.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Setup Profissional</h3>
+        <p>
+          Ideal para edição, programação e streaming.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Alta Tecnologia</h3>
+        <p>
+          SSD ultra rápido e componentes premium.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPUTADORES -->
+<section id="computadores">
+
+  <div class="hero">
+    <h2>Computadores Potentes</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>PC Gamer Extreme</h3>
+        <p>
+          RTX 5090, Ryzen 9 e 64GB RAM DDR5, Configuração com foco em desempenho em jogos de alta demanda gráfica.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>PC Streaming</h3>
+        <p>
+          Ideal para lives e jogos pesados. Conténdo uma boa placa de vídeo e processador potente.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>PC Office Turbo</h3>
+        <p>
+          Velocidade e desempenho para trabalho, garantindo durabilidade e confiábilidade como ponto principal.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- PEÇAS -->
+<section id="pecas">
+
+  <div class="hero">
+    <h2>Peças de Informática</h2>
+
+    <ul>
+      <li>Placas de vídeo RTX</li>
+      <li>Processadores Intel e Ryzen</li>
+      <li>Memórias RAM DDR5</li>
+      <li>SSD NVMe Ultra Rápido</li>
+      <li>Fontes Gamer</li>
+      <li>Coolers RGB</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+
+  <div class="hero contato">
+    <h2>Contato</h2>
+
+    <p>Email: kauan.7897825@aluno.mg.gov.br</p>
+    <p>Telefone: (31) 99999-9999</p>
+    <p>Criadores: Kauan e Kayque</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 PowerTech Informática - Criado por Kauan e Kayque</p>
+</footer>
+
+<script>
+  function mostrarPagina(id){
+
+    let paginas = document.querySelectorAll("section");
+
+    paginas.forEach(function(pagina){
+      pagina.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
